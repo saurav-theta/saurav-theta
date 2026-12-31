@@ -29,11 +29,11 @@ Here are some ideas to get you started:
 <h2 align="left">🛠️ Tech Stack</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,express&perline=8" />
+  <img src="https://skillicons.dev/icons?i=js&perline=8" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=lua,c&perline=8" />
+  <img src="https://skillicons.dev/icons?i=lua&perline=8" />
 </p>
 
 <!-- <p align="left">
@@ -45,5 +45,6 @@ Here are some ideas to get you started:
      width="50"
      height="50"
      alt="LÖVE2D Logo">
-     </p>
+  <span>LÖVE2D</span>
+</p>
 
