@@ -39,4 +39,11 @@ Here are some ideas to get you started:
 <!-- <p align="left">
   <img src="https://skillicons.dev/icons?i=vscode,docker,linux,figma,tailwind,bootstrap&perline=8" />
 </p> -->
+<h2 align="left">Frameworks</h2>
+<p>
+<img src="https://love2d-community.github.io/love-api/assets/logo.png"
+     width="50"
+     height="50"
+     alt="LÖVE2D Logo">
+     </p>
 
