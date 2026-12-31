@@ -14,5 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-[JavaScript](https://shields.io)
 
+
+### Languages:
+
+![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat&logo=html5)
+![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat&logo=CSS3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
+![NodeJS](https://img.shields.io/badge/-NodeJS-000000?style=flat&logo=nodedotjs)
+![PHP](https://img.shields.io/badge/-PHP-000000?style=flat&logo=php)
+![C](https://img.shields.io/badge/-C-000000?style=flat&logo=c)
