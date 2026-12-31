@@ -18,9 +18,25 @@ Here are some ideas to get you started:
 
 ### Languages:
 
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat&logo=CSS3&logoColor=1572B6)
+<!-- ![HTML5](https://img.shields.io/badge/-HTML5-000000?style=flat&logo=html5) -->
+<!-- ![CSS3](https://img.shields.io/badge/-CSS3-000000?style=flat&logo=CSS3&logoColor=1572B6) -->
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
-![NodeJS](https://img.shields.io/badge/-NodeJS-000000?style=flat&logo=nodedotjs)
-![PHP](https://img.shields.io/badge/-PHP-000000?style=flat&logo=php)
-![C](https://img.shields.io/badge/-C-000000?style=flat&logo=c)
+<!-- ![NodeJS](https://img.shields.io/badge/-NodeJS-000000?style=flat&logo=nodedotjs) -->
+<!-- ![PHP](https://img.shields.io/badge/-PHP-000000?style=flat&logo=php) -->
+<!-- ![C](https://img.shields.io/badge/-C-000000?style=flat&logo=c) -->
+
+
+<h2 align="left">🛠️ Tech Stack</h2>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express&perline=8" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,mongodb,mysql,postgres,git,github&perline=8" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,docker,linux,figma,tailwind,bootstrap&perline=8" />
+</p>
+
