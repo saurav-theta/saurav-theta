@@ -1,4 +1,8 @@
-## Hi there 👋
+## About Me
+<ul>
+  <li>I am not an engineer.</li>
+  <li>But i love coding.</li>
+</ul>
 
 <!--
 **saurav-theta/saurav-theta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
